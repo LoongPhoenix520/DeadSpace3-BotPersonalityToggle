@@ -1,5 +1,7 @@
 # Dead Space 3 禁用机器人个性包工具
 
+**简体中文** | [English](./README_EN.md)
+
 适用于 Windows 版《死亡空间 3》（Dead Space 3，Steam / EA App 通用）的轻量静默补丁与极简一键开关，用于关闭 **机器人个性组合包（Bot Personality Pack）** 的资源回收机器人语音及字幕，并阻止向联机队友广播语音事件。
 
 > **背景说明**  
@@ -22,7 +24,7 @@
 
 ### 方式一：一键开关工具（推荐）
 
-从 GitHub **Releases** 页面下载 `DS3BotVoiceToggle.exe`（免安装，可放在任意目录）：
+从 [GitHub Releases](https://github.com/LoongPhoenix520/DeadSpace3-BotPersonalityToggle/releases) 下载 `DS3BotVoiceToggle.exe`（免安装，可放在任意目录）：
 
 1. 退出正在运行的《死亡空间 3》；
 2. 双击运行 `DS3BotVoiceToggle.exe`，程序会自动识别 Steam / EA App 游戏目录（也可点击「浏览...」手动指定）；
@@ -56,7 +58,7 @@ DS3BotVoiceToggle.exe --enable --mode dll --game-dir "C:\Program Files (x86)\Ste
 
 ### 方式二：手动放置补丁文件
 
-若不需要图形开关，可从 GitHub **Releases** 页面下载对应的单文件补丁（按需任选**其一**，请勿同时放入多份），删除对应文件即恢复原版：
+若不需要图形开关，可从 [GitHub Releases](https://github.com/LoongPhoenix520/DeadSpace3-BotPersonalityToggle/releases) 下载 `dll.zip` 并解压，从压缩包内按需**任选其一**放入游戏目录（请勿同时放入多份），删除对应文件即恢复原版：
 
 | 文件 | 适用场景 | 放置位置 |
 | :--- | :--- | :--- |
@@ -90,7 +92,8 @@ DS3BotVoiceToggle.exe --enable --mode dll --game-dir "C:\Program Files (x86)\Ste
 │   ├── src/                     # .NET Framework 4.x WinForms 极简高 DPI 开关工具源码
 │   └── build.ps1                # 使用系统内置 csc.exe 编译单文件 EXE（内嵌三份原生补丁）
 ├── LICENSE                      # MITNC-1.0 开源协议
-└── README.md
+├── README.md                    # 中文说明
+└── README_EN.md                 # English README
 ```
 
 ---
@@ -99,7 +102,7 @@ DS3BotVoiceToggle.exe --enable --mode dll --game-dir "C:\Program Files (x86)\Ste
 
 仓库仅包含源代码；克隆后按顺序执行以下两步即可生成全部成品：
 
-1. **编译三份 32 位原生补丁**（需 32 位 TCC 0.9.27，支持从 `PATH` 自动查找或通过 `-TccPath` 指定，产物输出至 `dll成品\`）：
+1. **编译三份 32 位原生补丁**（需 32 位 TCC 0.9.27，支持从 `PATH` / `TCC_PATH` / `.tcc_path` 自动查找或通过 `-TccPath` 指定，产物输出至 `dll成品\`）：
    ```powershell
    .\build.ps1
    # 或指定 tcc.exe 路径：
