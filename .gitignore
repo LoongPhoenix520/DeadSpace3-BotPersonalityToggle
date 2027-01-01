@@ -1,0 +1,15 @@
+.build_tmp/
+.tcc_path
+dll成品/
+一键开关工具/DS3BotVoiceToggle.exe
+PROGRESS.md
+DS3BotVoiceToggle.state.ini
+*TauPatch*.zip
+*.downloading
+*.def
+*.obj
+*.pdb
+*.log
+*.user
+Thumbs.db
+desktop.ini
